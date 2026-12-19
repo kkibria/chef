@@ -13,7 +13,7 @@ dependencies = [
 ]
 
 [project.scripts]
-{{__target__}} = "{{__target__}}.cli:main"
+{{__module__}} = "{{__module__}}.cli:main"
 
 [build-system]
 requires = ["uv_build>=0.9.15,<0.10.0"]
